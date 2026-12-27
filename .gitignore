@@ -1,0 +1,11 @@
+# Swift Package Manager build artifacts
+.build/
+.swiftpm/
+
+# Built macOS app bundle (distribute via GitHub Releases or build with ./build.sh)
+TokenBar.app/
+
+# macOS metadata
+.DS_Store
+*.swp
+*~
