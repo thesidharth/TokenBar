@@ -31,9 +31,9 @@ Built natively with SwiftUI (`MenuBarExtra`) — no Electron, no background daem
 ## Build & Run
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/thesidharth/TokenBar.git
 cd TokenBar
-./build.sh
+bash build.sh
 open TokenBar.app
 ```
 
@@ -41,7 +41,7 @@ To install permanently, drag `TokenBar.app` into `/Applications` and optionally 
 
 ### Gatekeeper Note (Pre-built Binaries)
 
-If you distribute `TokenBar.app` without an Apple Developer ID certificate (ad-hoc signed), macOS Gatekeeper may block the first launch. Recipients can either build from source using `./build.sh` or run:
+If you distribute `TokenBar.app` without an Apple Developer ID certificate (ad-hoc signed), macOS Gatekeeper may block the first launch. Recipients can either build from source using `bash build.sh` or run:
 
 ```bash
 xattr -cr TokenBar.app
